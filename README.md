@@ -2,7 +2,7 @@
 
 Estimating the short-term effect of a managerial change on team performance in Italian Serie A (2004/05–2017/18), comparing five estimators: naive difference, adjusted OLS, Post-Double-Selection Lasso, Double Machine Learning and Propensity Score Weighting.
 
-**Notebook:** [`notebooks/managerial_dismissal_analysis.ipynb`](notebooks/managerial_dismissal_analysis.ipynb) (all outputs and charts are visible on GitHub, no setup needed)
+**Notebook:** [`notebooks/managerial_dismissal_analysis.ipynb`](notebooks/managerial_dismissal_analysis.ipynb) 
 
 ## Question
 Clubs dismiss coaches when results are already bad, so a simple before/after comparison is biased by selection. After accounting for the crisis that triggered the change, does a new coach improve points per match?
