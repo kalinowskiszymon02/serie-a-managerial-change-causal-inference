@@ -52,7 +52,8 @@ jupyter notebook notebooks/managerial_dismissal_analysis.ipynb
 Tested with Python 3.13.
 
 ## Authors
-Group project (team of 3), University of Padova (MSc Applied Economics). Published here as a portfolio piece with the agreement of all team members.
+Group project (team of 3), University of Padova (MSc Applied Economics). 
+Published here as a portfolio piece with the agreement of all team members.
 
 ## Reference
 Narita, K., Tena, J. D., & Detotto, C. (2023). Causal inference with observational data: A tutorial on propensity score analysis. *The Leadership Quarterly*, 34(2), 101678.
